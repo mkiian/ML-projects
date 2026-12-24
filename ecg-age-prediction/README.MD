@@ -46,7 +46,7 @@ For a rough comparison, a 2024 study using deep learning on about 510,000 ECGs f
 
 ## What the model uses
 
-![Feature importance](images/feature_importance.png)
+![Feature importance](feature_importance.png)
 
 The top features fall into three groups: flatter T waves, a left shift of the heart's axis, and P wave / PR changes. These are also known signs of normal aging [2].
 
